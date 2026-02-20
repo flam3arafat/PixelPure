@@ -1,0 +1,5 @@
+{
+  "name": "PixelPure",
+  "description": "Automatically enhance image quality and remove artifacts from Gemini-generated images.",
+  "requestFramePermissions": []
+}
